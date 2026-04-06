@@ -1,13 +1,70 @@
-body {
+.main-header {
+  background-color: #f8c3c3;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.main-header ul {
+  list-style: none;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  display: flex;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.main-header li {
+  margin-left: 20px;
+  text-transform: uppercase;
+}
+
+.main-header a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.main-header a:hover {
+  color: #f0a500;
+}
+
+
+
+
+
+
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  background-color: #7bbbe6;
+
+  height: 500px;
+}
+
+.box {
+  width: 120px;
+  height: 120px;
+  background: #3498db;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+
+
+
+
+
+.footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
 }
